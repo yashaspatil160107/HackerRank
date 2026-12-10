@@ -4,9 +4,6 @@
 **Course:** Portfolio Building B25CS0311  
 **Activity:** Activity 8 – HackerRank Algorithmic Problem-Solving & Portfolio Integration
 
-## HackerRank Profile
-Add your public HackerRank profile URL here: `https://www.hackerrank.com/profile/YOUR_USERNAME`
-
 ## Problems and Complexity
 
 | No. | Problem | Time Complexity | Auxiliary Space |
